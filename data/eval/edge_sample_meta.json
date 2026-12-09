@@ -1,0 +1,27 @@
+{
+  "seed": 2026,
+  "n": 180,
+  "min_per_type": 20,
+  "relations": "/Users/UFile/PTMXH/hollywood-social-net/data/processed/llm_relations.csv",
+  "llm_population": {
+    "CONFLICT_WITH": 34,
+    "CONSIDERED_FOR_ROLE": 732,
+    "DECLINED_ROLE": 208,
+    "LEFT_PROJECT": 116,
+    "REPLACED_IN_ROLE": 89,
+    "REPRESENTED_BY": 9
+  },
+  "llm_sample": {
+    "CONFLICT_WITH": 21,
+    "CONSIDERED_FOR_ROLE": 67,
+    "DECLINED_ROLE": 32,
+    "LEFT_PROJECT": 26,
+    "REPLACED_IN_ROLE": 25,
+    "REPRESENTED_BY": 9
+  },
+  "rule_population": {
+    "REPLACED_IN_ROLE": 10,
+    "REPRESENTED_BY": 13
+  },
+  "overlap_llm_rule": 15
+}

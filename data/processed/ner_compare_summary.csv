@@ -1,0 +1,7 @@
+type,qwen,spacy,both,qwen_only,spacy_only,jaccard,qwen_found_by_spacy_loose,spacy_found_by_qwen_loose,qwen_name_also_in_spacy,qwen_silver_precision,spacy_silver_precision,silver_gold,qwen_silver_recall,spacy_silver_recall
+PERSON,766,1120,617,149,503,0.486,0.869,0.687,0.808,0.377,0.227,271,0.934,0.934
+FILM,134,63,8,126,55,0.042,0.104,0.206,0.224,0.649,0.159,86,0.686,0.116
+STUDIO,80,27,17,63,10,0.189,0.237,0.778,0.325,0.275,0.926,22,0.864,0.727
+AGENCY,17,15,6,11,9,0.231,0.353,0.4,0.412,0.353,0.733,4,0.5,0.75
+AWARD,17,25,6,11,19,0.167,0.529,0.36,0.353,0.059,0.0,2,0.5,0.0
+ALL,1014,1250,654,360,596,0.406,0.704,0.654,0.679,0.399,0.24,385,0.868,0.732
